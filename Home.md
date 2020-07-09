@@ -1,4 +1,4 @@
-Welcome to the Is-going-to-college-a-good-investment- wiki!
+Question: Is-going-to-college-a-good-investment
 
 ## Introduction 
 
